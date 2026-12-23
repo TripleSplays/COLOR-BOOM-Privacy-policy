@@ -17,7 +17,7 @@ does not send gameplay data to us.
 
 ## Data stored on your device
 
-Your progress (level, best score, endless scores, coins, Removed Forced Ads purchase
+Your progress (level, best score, endless scores, coins, Remove Forced Ads purchase
 status, theme choice and the board in progress) is saved in a file on your
 device. It never leaves the device, is not backed up by us, and is deleted when
 you uninstall the game or clear its data.
