@@ -40,8 +40,6 @@ Android Settings > Privacy > Ads. AdMob's own practices are described at
 
 ## Purchases (Google Play Billing)
 
-## Purchases (Google Play Billing)
-
 Coin packs and the one-time "Remove Forced Ads" purchase are processed entirely
 by Google Play. We never see or store your payment details. The game receives
 only the confirmation that a product was purchased so it can credit coins or
