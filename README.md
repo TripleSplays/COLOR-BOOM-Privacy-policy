@@ -1,6 +1,6 @@
  Privacy Policy for Color Boom
 
-Effective date: November 11, 2026
+Effective date: December 22, 2026
 
 Color Boom ("the game") is a block puzzle game for Android published under the
 package name `com.summer.colorbloom`. This policy explains what the game does
@@ -17,7 +17,7 @@ does not send gameplay data to us.
 
 ## Data stored on your device
 
-Your progress (level, best score, endless scores, coins, purchased no-ads
+Your progress (level, best score, endless scores, coins, Removed Forced Ads purchase
 status, theme choice and the board in progress) is saved in a file on your
 device. It never leaves the device, is not backed up by us, and is deleted when
 you uninstall the game or clear its data.
