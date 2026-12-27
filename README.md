@@ -1,4 +1,4 @@
-Privacy Policy for Color Boom
+# Privacy Policy for Color Boom
 
 Effective date: December 26, 2026
 
